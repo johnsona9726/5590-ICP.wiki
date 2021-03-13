@@ -26,8 +26,8 @@ For this dataset, I got the accuracy:
 ![image](https://user-images.githubusercontent.com/54555320/111020796-0062c600-838e-11eb-8964-8dd19a7a56eb.png)
 
 ## 3.	Normalize the data before feeding the data to the model and check how the normalization change your accuracy (code given below).
-## ``from sklearn.preprocessing import StandardScaler
-## ``sc = StandardScaler()
+`` from sklearn.preprocessing import StandardScaler
+`` sc = StandardScaler()
 
 I achieved this by adding the following code before creating the model:
 
