@@ -37,3 +37,5 @@ I achieved this by adding the following code before creating the model:
 And the accuracy changed to:
 
 ![image](https://user-images.githubusercontent.com/54555320/111020968-01e0be00-838f-11eb-9e3b-401fe6d10054.png)
+
+Video link: https://www.youtube.com/watch?v=YknskvzlFH0
