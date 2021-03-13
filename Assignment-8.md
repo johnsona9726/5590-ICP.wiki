@@ -27,6 +27,7 @@ For this dataset, I got the accuracy:
 
 ## 3.	Normalize the data before feeding the data to the model and check how the normalization change your accuracy (code given below).
 `` from sklearn.preprocessing import StandardScaler
+
 `` sc = StandardScaler()
 
 I achieved this by adding the following code before creating the model:
