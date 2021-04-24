@@ -1,5 +1,7 @@
 # ICP 12
 
+Video link: https://www.youtube.com/watch?v=PjEUuvjxeIg
+
 ## 1. Save the model and use the saved model to predict on new text data 
 
 I ran the source code given in class, and then followed the instructions to save the model and reload and run it on the new text data. 
